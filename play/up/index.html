@@ -59,7 +59,7 @@ canvas { touch-action: none; }
     const wasm = URL.createObjectURL(new Blob(parts, { type: 'application/wasm' }));
     window.CanvasKit = await CanvasKitInit({ locateFile: () => wasm });
     URL.revokeObjectURL(wasm);
-    for (const source of ["/escape-game/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js","/escape-game/_expo/static/js/web/__common-713eea4d25345e6d4ead25f11d5832f2.js","/escape-game/_expo/static/js/web/entry-146479559c372c09109f445eefebca8e.js"]) {
+    for (const source of ["/escape-game/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js","/escape-game/_expo/static/js/web/__common-38feb917ef1a1a1a4b2d02a1a08a5377.js","/escape-game/_expo/static/js/web/entry-75115451265c293386f19b99183d1a53.js"]) {
       const script = document.createElement('script');
       // In this order.
       script.async = false;
